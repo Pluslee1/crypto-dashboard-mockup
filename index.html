@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Dashboard Mockup</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+      font-family: 'Arial', sans-serif;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .mockup-container {
+      width: 800px;
+      background: #1e1e3f;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(139, 92, 246, 0.3);
+      border: 2px solid #8b5cf6;
+    }
+    .header {
+      background: #2d2b55;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #8b5cf6;
+    }
+    .logo { color: #8b5cf6; font-weight: bold; font-size: 24px; }
+    .nav { display: flex; gap: 20px; }
+    .nav-item { color: #a5b4fc; cursor: pointer; }
+    .nav-item.active { color: #8b5cf6; }
+    .main-content { padding: 30px; }
+    .stats-grid { 
+      display: grid; 
+      grid-template-columns: repeat(4, 1fr); 
+      gap: 15px; 
+      margin-bottom: 30px;
+    }
+    .stat-card {
+      background: #2d2b55;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #4441a0;
+    }
+    .stat-value { 
+      color: #8b5cf6; 
+      font-size: 24px; 
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .stat-label { color: #a5b4fc; font-size: 12px; }
+    .chart-container {
+      background: #2d2b55;
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid #4441a0;
+      height: 300px;
+      position: relative;
+    }
+    .chart-placeholder {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, #2d2b55 25%, #3d3b6b 25%, #3d3b6b 50%, #2d2b55 50%, #2d2b55 75%, #3d3b6b 75%);
+      background-size: 20px 20px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8b5cf6;
+      font-size: 18px;
+    }
+    .price-up { color: #10b981; }
+    .price-down { color: #ef4444; }
+  </style>
+</head>
+<body>
+  <div class="mockup-container">
+    <div class="header">
+      <div class="logo">CRYPTO DASH</div>
+      <div class="nav">
+        <div class="nav-item active">Dashboard</div>
+        <div class="nav-item">Portfolio</div>
+        <div class="nav-item">Analytics</div>
+        <div class="nav-item">Settings</div>
+      </div>
+    </div>
+    <div class="main-content">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">$45,231.89</div>
+          <div class="stat-label">BTC Price</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value price-up">+2.34%</div>
+          <div class="stat-label">24H Change</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">$892.4B</div>
+          <div class="stat-label">Market Cap</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">1.2M</div>
+          <div class="stat-label">Transactions</div>
+        </div>
+      </div>
+      <div class="chart-container">
+        <div class="chart-placeholder">
+          Price Chart - BTC/USD - 7 Day History
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
